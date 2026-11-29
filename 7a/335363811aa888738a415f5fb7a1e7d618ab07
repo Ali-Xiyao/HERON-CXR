@@ -1,0 +1,62 @@
+data/reports.py
+  s_2a7294f78eab9d::t_312f4653386a9a 10
+  s_2a7294f78eab9d::t_86090045a988ed 1-9,11-117
+tests/test_inputs.py
+  s_2a7294f78eab9d::t_312f4653386a9a 74-96
+  s_2a7294f78eab9d::t_514e28dc8757e4 45-73
+  s_2a7294f78eab9d::t_410ddf199114e1 1-44
+README.md
+  s_2a7294f78eab9d::t_312f4653386a9a 7,9,11-17,21,33,35-67
+.gitignore
+  s_2a7294f78eab9d::t_312f4653386a9a 1-11
+tests/test_statistics.py
+  s_2a7294f78eab9d::t_514e28dc8757e4 1-47
+  s_2a7294f78eab9d::t_312f4653386a9a 48-54
+evaluation/posterior.py
+  s_2a7294f78eab9d::t_312f4653386a9a 6-80
+  s_2a7294f78eab9d::t_bdadc22c07b076 1-5,81-123
+tests/test_model.py
+  s_2a7294f78eab9d::t_514e28dc8757e4 1-63
+data/__init__.py
+  s_2a7294f78eab9d::t_ad471b4ee16348 1
+data/labels.py
+  s_2a7294f78eab9d::t_cd164a3baf614a 1-145
+data/ontology.py
+  s_2a7294f78eab9d::t_2ba926a65ffbea 1-21
+data/study_pairs.py
+  s_2a7294f78eab9d::t_b3ea100bf9d529 1-225
+encoders/__init__.py
+  s_2a7294f78eab9d::t_a9b1015740b118 1
+encoders/text.py
+  s_2a7294f78eab9d::t_130cc82d986e39 1-49
+encoders/visual.py
+  s_2a7294f78eab9d::t_b7133a7f4b9af8 1-176
+evaluation/__init__.py
+  s_2a7294f78eab9d::t_fbbfe240124b0e 1
+evaluation/metrics.py
+  s_2a7294f78eab9d::t_1c10f5c4266828 1-429
+evaluation/resampling.py
+  s_2a7294f78eab9d::t_0b7df7297be269 1-396
+model.py
+  s_2a7294f78eab9d::t_c67fd4958a388b 10-12
+tests/test_labels.py
+  s_2a7294f78eab9d::t_f84c5e73e1e535 1-146
+tests/test_metrics.py
+  s_2a7294f78eab9d::t_ea8ba0dda8bb6c 1-447
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7a335363811aa888738a415f5fb7a1e7d618ab07",
+  "prompts": {},
+  "sessions": {
+    "s_2a7294f78eab9d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a227f3-92e9-7dc0-a93a-230f03aae187",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "HERON-CXR contributors <contributors@heron-cxr.invalid>"
+    }
+  }
+}
