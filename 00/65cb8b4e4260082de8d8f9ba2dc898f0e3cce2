@@ -1,0 +1,19 @@
+README.md
+  s_2a7294f78eab9d::t_9b410bbfa4385d 1,7,19,33,65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0065cb8b4e4260082de8d8f9ba2dc898f0e3cce2",
+  "prompts": {},
+  "sessions": {
+    "s_2a7294f78eab9d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a227f3-92e9-7dc0-a93a-230f03aae187",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "HERON-CXR contributors <contributors@heron-cxr.invalid>"
+    }
+  }
+}
