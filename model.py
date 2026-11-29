@@ -7,18 +7,11 @@ from typing import NamedTuple
 import torch
 from torch import nn
 
-CLASSES = ("Stable", "Improved", "Worse", "New", "Resolved")
-TEXT_WIDTH = 512
+from data.ontology import CLASSES, TEXT_WIDTH
+from data.reports import prior_key  # Re-exported for callers of the original release.
+
 MATCH_WIDTH = 256
 VISUAL_WIDTH = 256
-
-
-def prior_key(row: dict) -> int | None:
-    """Identify the historical report to retrieve for a comparison."""
-    study = row.get("prior_study_id")
-    if study in (None, "", 0):
-        return None
-    return int(study)
 
 
 class FindingQuery(nn.Module):
