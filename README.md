@@ -1,10 +1,10 @@
-# HERON-CXR
+# 🩻 HERON-CXR
 
 Core implementation for *Historical Report Grounding and Cross-Finding Posterior Coupling for Fine-Grained Progression Classification in Longitudinal Chest Radiographs*.
 
 HERON grades the change in a target finding between two chest radiographs. For each finding, it compares the image pair, attends to relevant sentences from the prior report, and refines its prediction using the other predictions for the same study pair. The five outputs are ordered as Stable, Improved, Worse, New, and Resolved.
 
-## Read the implementation
+## 🧭 Read the implementation
 
 | Paper step | Source | What to look for |
 | --- | --- | --- |
@@ -16,7 +16,7 @@ HERON grades the change in a target finding between two chest radiographs. For e
 | Supervise progression and endpoints | [Training objective](objective.py) | Combine class-balanced focal loss with 0.1 times the endpoint loss. Stable rows penalize disagreement between endpoint presence probabilities. |
 | Score predictions and estimate uncertainty | [Classification metrics](evaluation/metrics.py), [posterior evaluation](evaluation/posterior.py), and [resampling](evaluation/resampling.py) | Inspect five-class macro-F1, cross-fitted temperature scaling, fixed-bin ECE, risk–coverage and paired patient-level bootstrap intervals. |
 
-## Input and output
+## 🔄 Input and output
 
 The trainable model accepts features produced by the frozen encoders. For the paper’s 416 × 416 configuration, the shared BioViL-T visual trunk uses output stride 16 and produces 676 patch tokens per image. The finding names and historical report sentences are embedded with the frozen BiomedCLIP text encoder.
 
@@ -30,7 +30,7 @@ The trainable model accepts features produced by the frozen encoders. For the pa
 
 The returned `logits` have shape (B, 5). Apply softmax over the last dimension for the final posterior. The two endpoint logits have shape (B,) each. The trainable model has 3,153,708 parameters.
 
-## Verify with synthetic inputs
+## 🧪 Verify with synthetic inputs
 
 From the repository root, run the CPU checks with Python, PyTorch, torchvision, NumPy, pytest, and scikit-learn installed.
 
@@ -62,7 +62,7 @@ with torch.inference_mode():
     print(output.logits.softmax(dim=-1).shape)  # torch.Size([3, 5])
 ```
 
-## Weights, data, and license
+## 📦 Weights, data, and license
 
 For the published visual geometry use `load_trunk(path, output_stride=16)` with the BioViL-T image checkpoint. The loader verifies the checkpoint hash and freezes the encoder. The text helpers take the frozen BiomedCLIP model and its tokenizer. The example above uses randomly initialized fusion weights for inspecting the computation. [BioViL-T weights](https://huggingface.co/microsoft/BiomedVLP-BioViL-T) · [BiomedCLIP weights](https://huggingface.co/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224)
 
